@@ -1,0 +1,6 @@
+/* Every token. Import this file, or one of the entry files that already does. */
+@import "./palette.css";
+@import "./color.css";
+@import "./type.css";
+@import "./layout.css";
+@import "./motion.css";

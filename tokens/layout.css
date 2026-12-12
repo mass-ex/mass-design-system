@@ -1,0 +1,63 @@
+/*
+ * Spacing, sizes, radius, shadow, breakpoints.
+ */
+:root {
+  /* Spacing. The number is a multiple of 4px: space-4 is 16px. */
+  --mass-space-1: 0.25rem;
+  --mass-space-2: 0.5rem;
+  --mass-space-3: 0.75rem;
+  --mass-space-4: 1rem;
+  --mass-space-6: 1.5rem;
+  --mass-space-8: 2rem;
+  --mass-space-12: 3rem;
+  --mass-space-16: 4rem;
+  --mass-space-24: 6rem;
+
+  /* Spacing that grows with the screen. */
+  --mass-space-gutter: clamp(
+    1rem,
+    0.4rem + 2.5vw,
+    2rem
+  ); /* page side padding */
+  --mass-space-section: clamp(
+    3rem,
+    1.7rem + 5.4vw,
+    6rem
+  ); /* band top and bottom */
+
+  /* Widths. */
+  --mass-width-narrow: 28.75rem; /* 460px. Forms. */
+  --mass-width-text: 48.75rem; /* 780px. Reading. */
+  --mass-width-content: 61.25rem; /* 980px. Page content. */
+  --mass-width-wide: 80rem; /* 1280px. Header, footer, app screens. */
+
+  /* Controls. Large enough for a gloved thumb. */
+  --mass-size-control: 3rem; /* 48px */
+  --mass-size-control-lg: 3.5rem; /* 56px */
+
+  /* Radius. Corners are square. Buttons and badges are pills. */
+  --mass-radius-none: 0;
+  --mass-radius-pill: 999px;
+  --mass-radius-circle: 50%;
+
+  /* Borders. */
+  --mass-border-thin: 1px;
+  --mass-border-thick: 2px;
+  --mass-border-accent: 4px;
+
+  /* Shadow. The brand is flat: use a shadow only on things that float above the page. */
+  --mass-shadow-none: none;
+  --mass-shadow-raised: 0 2px 8px rgb(44 44 44 / 0.16);
+  --mass-shadow-overlay: 0 8px 24px rgb(44 44 44 / 0.24);
+
+  /*
+   * Breakpoints, mobile first. CSS cannot read a custom property inside @media,
+   * so stylesheets repeat these values. A test checks that they match.
+   */
+  --mass-breakpoint-sm: 40rem; /* 640px */
+  --mass-breakpoint-md: 48rem; /* 768px */
+  --mass-breakpoint-lg: 64rem; /* 1024px */
+  --mass-breakpoint-xl: 80rem; /* 1280px */
+
+  --mass-z-header: 10;
+}

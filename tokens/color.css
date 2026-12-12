@@ -1,0 +1,64 @@
+/*
+ * Semantic colours. Use these names in components and pages.
+ * Each name has a light value and a dark value. The light theme is the default.
+ * Which foreground may sit on which background is listed in pairs.json and tested.
+ *
+ * Dark values apply inside any element with class "mass-dark" (a charcoal band, the header,
+ * the footer) and on a page whose root element has data-theme="dark".
+ */
+:root,
+[data-theme="light"],
+.mass-light {
+  color-scheme: light;
+
+  --mass-color-bg: var(--mass-white);
+  --mass-color-surface: var(--mass-grey-50);
+  --mass-color-surface-tint: var(--mass-blue-100);
+
+  --mass-color-text: var(--mass-charcoal);
+  --mass-color-text-muted: var(--mass-grey-700);
+  --mass-color-heading: var(--mass-blue-700);
+
+  --mass-color-action: var(--mass-blue-700);
+  --mass-color-action-hover: var(--mass-blue-900);
+  --mass-color-on-action: var(--mass-white);
+  --mass-color-focus: var(--mass-blue-700);
+
+  --mass-color-border: var(--mass-grey-300);
+  --mass-color-border-strong: var(--mass-grey-700);
+
+  --mass-color-danger: var(--mass-red-700);
+  --mass-color-danger-surface: var(--mass-red-100);
+  --mass-color-success: var(--mass-green-700);
+  --mass-color-success-surface: var(--mass-green-100);
+  --mass-color-warning: var(--mass-amber-700);
+  --mass-color-warning-surface: var(--mass-amber-100);
+}
+
+[data-theme="dark"],
+.mass-dark {
+  color-scheme: dark;
+
+  --mass-color-bg: var(--mass-charcoal);
+  --mass-color-surface: var(--mass-grey-800);
+  --mass-color-surface-tint: var(--mass-blue-900);
+
+  --mass-color-text: var(--mass-white);
+  --mass-color-text-muted: var(--mass-grey-300);
+  --mass-color-heading: var(--mass-blue-400);
+
+  --mass-color-action: var(--mass-blue-400);
+  --mass-color-action-hover: var(--mass-blue-200);
+  --mass-color-on-action: var(--mass-charcoal);
+  --mass-color-focus: var(--mass-blue-400);
+
+  --mass-color-border: var(--mass-grey-700);
+  --mass-color-border-strong: var(--mass-grey-500);
+
+  --mass-color-danger: var(--mass-red-300);
+  --mass-color-danger-surface: var(--mass-grey-800);
+  --mass-color-success: var(--mass-green-300);
+  --mass-color-success-surface: var(--mass-grey-800);
+  --mass-color-warning: var(--mass-amber-300);
+  --mass-color-warning-surface: var(--mass-grey-800);
+}

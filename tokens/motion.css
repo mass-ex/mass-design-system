@@ -1,0 +1,8 @@
+/*
+ * Motion. Short and plain. css/base.css turns it off for people who ask for reduced motion.
+ */
+:root {
+  --mass-duration-fast: 120ms;
+  --mass-duration-base: 200ms;
+  --mass-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
