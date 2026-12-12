@@ -1,0 +1,93 @@
+/*
+ * The Starlight theme: fonts, tokens, and the Mass tokens mapped onto Starlight's own
+ * custom properties. List it in customCss in astro.config.mjs:
+ *
+ *   starlight({ customCss: ["@mass-ex/design-system/starlight.css"] })
+ *
+ * Starlight puts data-theme="light" or data-theme="dark" on the root element. The Mass
+ * tokens switch on the same attribute, so both of Starlight's themes are covered.
+ * Starlight names its greys from the text end: in the dark theme "white" is the strongest
+ * text and "black" is the page, and in the light theme the same names are reversed.
+ */
+@import "./fonts/poppins.css";
+@import "./tokens/index.css";
+
+:root {
+  --sl-font: var(--mass-font-sans);
+  --sl-font-mono: var(--mass-font-mono);
+}
+
+/* Dark theme. */
+:root,
+::backdrop {
+  --sl-color-white: var(--mass-white);
+  --sl-color-gray-1: var(--mass-grey-50);
+  --sl-color-gray-2: var(--mass-grey-300);
+  --sl-color-gray-3: var(--mass-grey-300);
+  --sl-color-gray-4: var(--mass-grey-500);
+  --sl-color-gray-5: var(--mass-grey-700);
+  --sl-color-gray-6: var(--mass-grey-800);
+  --sl-color-black: var(--mass-charcoal);
+
+  --sl-color-accent-low: var(--mass-blue-900);
+  --sl-color-accent: var(--mass-blue-400);
+  --sl-color-accent-high: var(--mass-blue-200);
+
+  --sl-color-blue-low: var(--mass-blue-900);
+  --sl-color-blue: var(--mass-blue-400);
+  --sl-color-blue-high: var(--mass-blue-200);
+  --sl-color-purple-low: var(--mass-blue-900);
+  --sl-color-purple: var(--mass-blue-400);
+  --sl-color-purple-high: var(--mass-blue-200);
+  --sl-color-green-low: var(--mass-grey-800);
+  --sl-color-green: var(--mass-green-300);
+  --sl-color-green-high: var(--mass-green-100);
+  --sl-color-orange-low: var(--mass-grey-800);
+  --sl-color-orange: var(--mass-amber-300);
+  --sl-color-orange-high: var(--mass-amber-100);
+  --sl-color-red-low: var(--mass-grey-800);
+  --sl-color-red: var(--mass-red-300);
+  --sl-color-red-high: var(--mass-red-100);
+
+  /* Starlight's own choice, gray-5, is too light behind inline code. */
+  --sl-color-bg-inline-code: var(--mass-grey-800);
+}
+
+/* Light theme. */
+:root[data-theme="light"],
+[data-theme="light"] ::backdrop {
+  --sl-color-white: var(--mass-charcoal);
+  --sl-color-gray-1: var(--mass-charcoal);
+  --sl-color-gray-2: var(--mass-charcoal);
+  --sl-color-gray-3: var(--mass-grey-700);
+  --sl-color-gray-4: var(--mass-grey-500);
+  --sl-color-gray-5: var(--mass-grey-300);
+  --sl-color-gray-6: var(--mass-grey-50);
+  --sl-color-gray-7: var(--mass-grey-50);
+  --sl-color-black: var(--mass-white);
+
+  --sl-color-accent-low: var(--mass-blue-100);
+  --sl-color-accent: var(--mass-blue-700);
+  --sl-color-accent-high: var(--mass-blue-900);
+
+  --sl-color-blue-low: var(--mass-blue-100);
+  --sl-color-blue: var(--mass-blue-700);
+  --sl-color-blue-high: var(--mass-blue-900);
+  --sl-color-purple-low: var(--mass-blue-100);
+  --sl-color-purple: var(--mass-blue-700);
+  --sl-color-purple-high: var(--mass-blue-900);
+  --sl-color-green-low: var(--mass-green-100);
+  --sl-color-green: var(--mass-green-700);
+  --sl-color-green-high: var(--mass-green-700);
+  --sl-color-orange-low: var(--mass-amber-100);
+  --sl-color-orange: var(--mass-amber-700);
+  --sl-color-orange-high: var(--mass-amber-700);
+  --sl-color-red-low: var(--mass-red-100);
+  --sl-color-red: var(--mass-red-700);
+  --sl-color-red-high: var(--mass-red-700);
+
+  --sl-color-bg-inline-code: var(--mass-grey-50);
+  --sl-color-hairline: var(--mass-grey-300);
+  --sl-color-hairline-light: var(--mass-grey-300);
+  --sl-color-hairline-shade: var(--mass-grey-300);
+}

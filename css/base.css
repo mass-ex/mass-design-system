@@ -1,0 +1,155 @@
+/*
+ * Base: a small reset and the default look of plain HTML elements.
+ * It needs the tokens (tokens/index.css) and the fonts (fonts/poppins.css).
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--mass-color-bg);
+  color: var(--mass-color-text);
+  font-family: var(--mass-font-sans);
+  font-size: var(--mass-text-base);
+  font-weight: var(--mass-weight-regular);
+  line-height: var(--mass-leading-normal);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 var(--mass-space-4);
+  color: var(--mass-color-heading);
+  font-weight: var(--mass-weight-bold);
+  line-height: var(--mass-leading-tight);
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--mass-text-4xl);
+}
+
+h2 {
+  font-size: var(--mass-text-3xl);
+}
+
+h3 {
+  font-size: var(--mass-text-2xl);
+  line-height: var(--mass-leading-snug);
+}
+
+h4 {
+  font-size: var(--mass-text-xl);
+  line-height: var(--mass-leading-snug);
+}
+
+h5,
+h6 {
+  font-size: var(--mass-text-lg);
+  line-height: var(--mass-leading-snug);
+}
+
+p,
+ul,
+ol,
+dl,
+blockquote,
+pre,
+figure {
+  margin: 0 0 var(--mass-space-4);
+}
+
+ul,
+ol {
+  padding-left: var(--mass-space-6);
+}
+
+strong,
+b {
+  font-weight: var(--mass-weight-semibold);
+}
+
+small {
+  font-size: var(--mass-text-sm);
+}
+
+a {
+  color: var(--mass-color-action);
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--mass-color-action-hover);
+  text-decoration-thickness: 0.14em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mass-color-focus);
+  outline-offset: 2px;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--mass-font-mono);
+  font-size: 0.9375em;
+}
+
+pre {
+  overflow-x: auto;
+  padding: var(--mass-space-4);
+  background-color: var(--mass-color-surface);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+hr {
+  margin: var(--mass-space-8) 0;
+  border: 0;
+  border-top: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+::selection {
+  background-color: var(--mass-color-action);
+  color: var(--mass-color-on-action);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
