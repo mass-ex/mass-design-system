@@ -2,7 +2,7 @@
 
 The design system for MASS Excavation & Demolition: the colours, type, spacing, fonts, logos and components that every MASS site and app uses, and a lint that checks they are used.
 
-It is plain files. There is no build step. Three repositories use it today:
+It is plain files. There is no build step. Three repositories are its consumers:
 
 | Repository      | What it is                        | What it imports |
 | --------------- | --------------------------------- | --------------- |
