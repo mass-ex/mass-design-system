@@ -1,0 +1,1220 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MASS design system specimen</title>
+    <link rel="icon" href="../logos/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../mass.css" />
+    <link rel="stylesheet" href="./specimen.css" />
+  </head>
+  <body>
+    <a class="mass-skip-link" href="#main">Skip to content</a>
+
+    <header class="mass-header mass-header--sticky mass-dark">
+      <div class="mass-header__inner">
+        <a class="mass-brand" href="#top">
+          <img
+            class="mass-brand__mark"
+            src="../logos/mass-mark.svg"
+            alt=""
+            width="700"
+            height="623"
+          />
+          <span class="mass-brand__name">
+            <span>MASS</span>
+            <span>Excavation &amp; Demolition</span>
+          </span>
+        </a>
+        <button
+          class="mass-nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav class="mass-nav" id="site-nav" aria-label="Main">
+          <ul class="mass-nav__list">
+            <li>
+              <a class="mass-nav__link" href="#top" aria-current="page"
+                >Specimen</a
+              >
+            </li>
+            <li><a class="mass-nav__link" href="#colour">Colour</a></li>
+            <li><a class="mass-nav__link" href="#type">Type</a></li>
+            <li><a class="mass-nav__link" href="#layout">Layout</a></li>
+            <li>
+              <a class="mass-nav__link" href="#components">Components</a>
+            </li>
+            <li><a class="mass-nav__link" href="#logo">Logo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="mass-hero mass-dark" id="top">
+        <div class="mass-container">
+          <h1 class="mass-hero__title">Ottawa's earthwork expert</h1>
+          <p class="mass-hero__lead">
+            Site development, demolition, excavation, backfilling, and heavy
+            equipment and truck rentals. One company for all heavy construction
+            needs.
+          </p>
+          <div class="mass-cluster">
+            <a class="mass-button mass-button--large" href="#form"
+              >Get a quote</a
+            >
+            <a
+              class="mass-button mass-button--secondary mass-button--large"
+              href="#cards"
+              >Our services</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band">
+        <div class="mass-container mass-container--text mass-center mass-stack">
+          <h2>What this page is</h2>
+          <p class="mass-lead">
+            Every token and every component of the MASS design system, drawn
+            with the files in this repository and nothing else.
+          </p>
+          <p>
+            The header and the hero above, and the footer below, are the
+            components themselves. The rules are in
+            <code>design-system.md</code>. The markup is in
+            <code>components.md</code>.
+          </p>
+        </div>
+      </section>
+
+      <section class="mass-band mass-band--surface" id="colour">
+        <div class="mass-container specimen-section">
+          <h2>Colour</h2>
+
+          <div class="mass-stack">
+            <h3>Palette</h3>
+            <p>
+              The raw colours. Charcoal, white, the brand blue and the two ends
+              of the logo gradient come from the current website. Blue 700 is
+              the accessible blue for text and controls on light backgrounds.
+            </p>
+            <ul class="specimen-swatches">
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-white)"
+                ></span>
+                <code>--mass-white</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-grey-50)"
+                ></span>
+                <code>--mass-grey-50</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-grey-300)"
+                ></span>
+                <code>--mass-grey-300</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-grey-500)"
+                ></span>
+                <code>--mass-grey-500</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-grey-700)"
+                ></span>
+                <code>--mass-grey-700</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-grey-800)"
+                ></span>
+                <code>--mass-grey-800</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-charcoal)"
+                ></span>
+                <code>--mass-charcoal</code>
+              </li>
+            </ul>
+            <ul class="specimen-swatches">
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-100)"
+                ></span>
+                <code>--mass-blue-100</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-200)"
+                ></span>
+                <code>--mass-blue-200</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-400)"
+                ></span>
+                <code>--mass-blue-400</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-500)"
+                ></span>
+                <code>--mass-blue-500</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-700)"
+                ></span>
+                <code>--mass-blue-700</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-blue-900)"
+                ></span>
+                <code>--mass-blue-900</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-gradient-brand)"
+                ></span>
+                <code>--mass-gradient-brand</code>
+              </li>
+            </ul>
+            <ul class="specimen-swatches">
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-red-100)"
+                ></span>
+                <code>--mass-red-100</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-red-300)"
+                ></span>
+                <code>--mass-red-300</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-red-700)"
+                ></span>
+                <code>--mass-red-700</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-green-100)"
+                ></span>
+                <code>--mass-green-100</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-green-300)"
+                ></span>
+                <code>--mass-green-300</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-green-700)"
+                ></span>
+                <code>--mass-green-700</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-amber-100)"
+                ></span>
+                <code>--mass-amber-100</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-amber-300)"
+                ></span>
+                <code>--mass-amber-300</code>
+              </li>
+              <li class="specimen-swatch">
+                <span
+                  class="specimen-swatch__chip"
+                  style="background: var(--mass-amber-700)"
+                ></span>
+                <code>--mass-amber-700</code>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mass-stack">
+            <h3>Semantic colours and allowed pairs</h3>
+            <p>
+              Components use these names. Each has a light value and a dark
+              value. Every pair shown here is in
+              <code>tokens/pairs.json</code> and is tested for contrast.
+            </p>
+            <div class="specimen-themes">
+              <div class="specimen-theme mass-light mass-stack">
+                <h4>Light theme</h4>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text);
+                    background: var(--mass-color-bg);
+                  "
+                >
+                  text on bg
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text-muted);
+                    background: var(--mass-color-surface);
+                  "
+                >
+                  text-muted on surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-heading);
+                    background: var(--mass-color-surface-tint);
+                  "
+                >
+                  heading on surface-tint
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-action);
+                    background: var(--mass-color-bg);
+                  "
+                >
+                  action on bg
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-on-action);
+                    background: var(--mass-color-action);
+                  "
+                >
+                  on-action on action
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-on-action);
+                    background: var(--mass-color-action-hover);
+                  "
+                >
+                  on-action on action-hover
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-danger);
+                    background: var(--mass-color-danger-surface);
+                  "
+                >
+                  danger on danger-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-success);
+                    background: var(--mass-color-success-surface);
+                  "
+                >
+                  success on success-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-warning);
+                    background: var(--mass-color-warning-surface);
+                  "
+                >
+                  warning on warning-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text);
+                    background: var(--mass-color-bg);
+                    border-color: var(--mass-color-border-strong);
+                  "
+                >
+                  border-strong around bg
+                </p>
+              </div>
+              <div class="specimen-theme mass-dark mass-stack">
+                <h4>Dark theme</h4>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text);
+                    background: var(--mass-color-bg);
+                  "
+                >
+                  text on bg
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text-muted);
+                    background: var(--mass-color-surface);
+                  "
+                >
+                  text-muted on surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-heading);
+                    background: var(--mass-color-surface-tint);
+                  "
+                >
+                  heading on surface-tint
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-action);
+                    background: var(--mass-color-bg);
+                  "
+                >
+                  action on bg
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-on-action);
+                    background: var(--mass-color-action);
+                  "
+                >
+                  on-action on action
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-on-action);
+                    background: var(--mass-color-action-hover);
+                  "
+                >
+                  on-action on action-hover
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-danger);
+                    background: var(--mass-color-danger-surface);
+                  "
+                >
+                  danger on danger-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-success);
+                    background: var(--mass-color-success-surface);
+                  "
+                >
+                  success on success-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-warning);
+                    background: var(--mass-color-warning-surface);
+                  "
+                >
+                  warning on warning-surface
+                </p>
+                <p
+                  class="specimen-pair"
+                  style="
+                    color: var(--mass-color-text);
+                    background: var(--mass-color-bg);
+                    border-color: var(--mass-color-border-strong);
+                  "
+                >
+                  border-strong around bg
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band" id="type">
+        <div class="mass-container specimen-section">
+          <h2>Type</h2>
+          <div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-5xl);
+                  font-weight: var(--mass-weight-bold);
+                  line-height: var(--mass-leading-tight);
+                "
+              >
+                Earthwork
+              </p>
+              <code>--mass-text-5xl, bold. Display.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-4xl);
+                  font-weight: var(--mass-weight-bold);
+                  line-height: var(--mass-leading-tight);
+                "
+              >
+                Excavation and backfill
+              </p>
+              <code>--mass-text-4xl, bold. Page heading, h1.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-3xl);
+                  font-weight: var(--mass-weight-bold);
+                  line-height: var(--mass-leading-tight);
+                "
+              >
+                Why choose us
+              </p>
+              <code>--mass-text-3xl, bold. Section heading, h2.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-2xl);
+                  font-weight: var(--mass-weight-bold);
+                  line-height: var(--mass-leading-snug);
+                "
+              >
+                Heavy equipment and truck rental
+              </p>
+              <code>--mass-text-2xl, bold. Sub-heading, h3.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-xl);
+                  font-weight: var(--mass-weight-bold);
+                  line-height: var(--mass-leading-snug);
+                "
+              >
+                Our mission
+              </p>
+              <code>--mass-text-xl, bold. Small heading, h4.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-lg);
+                  font-weight: var(--mass-weight-semibold);
+                  line-height: var(--mass-leading-relaxed);
+                "
+              >
+                Serving Ottawa and the surrounding regions.
+              </p>
+              <code>--mass-text-lg, semibold. Lead paragraph.</code>
+            </div>
+            <div class="specimen-row">
+              <p style="font-size: var(--mass-text-base)">
+                Residential, industrial, commercial and institutional work.
+              </p>
+              <code>--mass-text-base, regular. Body and controls.</code>
+            </div>
+            <div class="specimen-row">
+              <p
+                style="
+                  font-size: var(--mass-text-base);
+                  font-weight: var(--mass-weight-medium);
+                "
+              >
+                Monday to Friday, 7 am to 5 pm
+              </p>
+              <code
+                >--mass-text-base, medium. Navigation and row headings.</code
+              >
+            </div>
+            <div class="specimen-row">
+              <p style="font-size: var(--mass-text-sm)">
+                Hints, captions and legal lines. Nothing is smaller than this.
+              </p>
+              <code>--mass-text-sm, regular. The smallest size.</code>
+            </div>
+            <div class="specimen-row">
+              <p style="font-family: var(--mass-font-mono)">
+                --mass-font-mono: 0123456789
+              </p>
+              <code>--mass-font-mono. Code only.</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band mass-band--surface" id="layout">
+        <div class="mass-container specimen-section">
+          <h2>Spacing, radius, shadow and motion</h2>
+
+          <div class="mass-stack">
+            <h3>Spacing</h3>
+            <div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-1)"
+                ></div>
+                <code>--mass-space-1, 4px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-2)"
+                ></div>
+                <code>--mass-space-2, 8px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-3)"
+                ></div>
+                <code>--mass-space-3, 12px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-4)"
+                ></div>
+                <code>--mass-space-4, 16px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-6)"
+                ></div>
+                <code>--mass-space-6, 24px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-8)"
+                ></div>
+                <code>--mass-space-8, 32px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-12)"
+                ></div>
+                <code>--mass-space-12, 48px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-16)"
+                ></div>
+                <code>--mass-space-16, 64px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-24)"
+                ></div>
+                <code>--mass-space-24, 96px</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-gutter)"
+                ></div>
+                <code>--mass-space-gutter, 16 to 32px. Page side padding.</code>
+              </div>
+              <div class="specimen-row">
+                <div
+                  class="specimen-bar"
+                  style="width: var(--mass-space-section)"
+                ></div>
+                <code
+                  >--mass-space-section, 48 to 96px. Top and bottom of a
+                  band.</code
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="mass-stack">
+            <h3>Radius and shadow</h3>
+            <p>
+              Corners are square. Buttons and badges are pills. The brand is
+              flat: a shadow is only for something that floats above the page.
+            </p>
+            <div class="mass-cluster">
+              <div class="specimen-token">
+                <div
+                  class="specimen-box"
+                  style="border-radius: var(--mass-radius-none)"
+                ></div>
+                <code>--mass-radius-none</code>
+              </div>
+              <div class="specimen-token">
+                <div
+                  class="specimen-box"
+                  style="border-radius: var(--mass-radius-pill)"
+                ></div>
+                <code>--mass-radius-pill</code>
+              </div>
+              <div class="specimen-token">
+                <div
+                  class="specimen-box"
+                  style="
+                    width: var(--mass-space-16);
+                    border-radius: var(--mass-radius-circle);
+                  "
+                ></div>
+                <code>--mass-radius-circle</code>
+              </div>
+              <div class="specimen-token">
+                <div
+                  class="specimen-box"
+                  style="box-shadow: var(--mass-shadow-raised)"
+                ></div>
+                <code>--mass-shadow-raised</code>
+              </div>
+              <div class="specimen-token">
+                <div
+                  class="specimen-box"
+                  style="box-shadow: var(--mass-shadow-overlay)"
+                ></div>
+                <code>--mass-shadow-overlay</code>
+              </div>
+            </div>
+          </div>
+
+          <div class="mass-stack">
+            <h3>Widths, breakpoints and motion</h3>
+            <div
+              class="mass-table-wrap"
+              tabindex="0"
+              role="region"
+              aria-label="Widths, breakpoints and motion tokens"
+            >
+              <table class="mass-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Token</th>
+                    <th scope="col">Value</th>
+                    <th scope="col">Use</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><code>--mass-width-narrow</code></th>
+                    <td>460px</td>
+                    <td>Forms</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-width-text</code></th>
+                    <td>780px</td>
+                    <td>Reading</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-width-content</code></th>
+                    <td>980px</td>
+                    <td>Page content</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-width-wide</code></th>
+                    <td>1280px</td>
+                    <td>Header, footer, app screens</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-size-control</code></th>
+                    <td>48px</td>
+                    <td>Smallest height of a button or field</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-size-control-lg</code></th>
+                    <td>56px</td>
+                    <td>The main action on a phone screen</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-breakpoint-sm</code></th>
+                    <td>640px</td>
+                    <td>Large phone, small tablet</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-breakpoint-md</code></th>
+                    <td>768px</td>
+                    <td>Tablet. The menu button becomes a row of links.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-breakpoint-lg</code></th>
+                    <td>1024px</td>
+                    <td>Laptop</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-breakpoint-xl</code></th>
+                    <td>1280px</td>
+                    <td>Desktop</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-duration-fast</code></th>
+                    <td>120ms</td>
+                    <td>Hover and press</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-duration-base</code></th>
+                    <td>200ms</td>
+                    <td>Things that open and close</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>--mass-ease-standard</code></th>
+                    <td>cubic-bezier(0.2, 0, 0, 1)</td>
+                    <td>Every transition</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band" id="components">
+        <div class="mass-container specimen-section">
+          <h2>Components</h2>
+
+          <div class="mass-stack">
+            <h3>Buttons and links</h3>
+            <div class="mass-cluster">
+              <button class="mass-button" type="button">Send request</button>
+              <button class="mass-button mass-button--secondary" type="button">
+                Contact us
+              </button>
+              <button class="mass-button mass-button--danger" type="button">
+                Delete entry
+              </button>
+              <button class="mass-button" type="button" disabled>
+                Not available
+              </button>
+            </div>
+            <div class="mass-cluster">
+              <button class="mass-button mass-button--large" type="button">
+                Clock in
+              </button>
+              <a
+                class="mass-button mass-button--secondary mass-button--large"
+                href="#components"
+                >Learn more</a
+              >
+            </div>
+            <p>
+              A link in a sentence looks like
+              <a href="#components">this link to our services</a>. A link on its
+              own uses the class:
+              <a class="mass-link" href="#components">Read the post</a>
+            </p>
+          </div>
+
+          <div class="mass-stack" id="cards">
+            <h3>Cards</h3>
+            <div class="mass-grid">
+              <article class="mass-card mass-card--accent">
+                <h4 class="mass-card__title">Excavation and backfill</h4>
+                <p>
+                  From a downtown condo with levels of underground parking to a
+                  suburban high school.
+                </p>
+                <p class="mass-card__footer">
+                  <a class="mass-link" href="#form">Ask about excavation</a>
+                </p>
+              </article>
+              <article class="mass-card mass-card--accent">
+                <h4 class="mass-card__title">Site services</h4>
+                <p>
+                  Water, sanitary and storm lines, septic systems, blanking and
+                  culverts.
+                </p>
+                <p class="mass-card__footer">
+                  <a class="mass-link" href="#form">Ask about site services</a>
+                </p>
+              </article>
+              <article class="mass-card mass-card--accent">
+                <h4 class="mass-card__title">
+                  Heavy equipment and truck rental
+                </h4>
+                <p>
+                  Triaxle dump trucks, backhoes, excavators and skid steers,
+                  each with an operator.
+                </p>
+                <p class="mass-card__footer">
+                  <a class="mass-link" href="#form">Ask about rentals</a>
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="mass-stack">
+            <h3>Alerts and badges</h3>
+            <div class="mass-alert" role="status">
+              <p class="mass-alert__title">Hours are due on Friday</p>
+              <p>Send this week's hours before 5 pm.</p>
+            </div>
+            <div class="mass-alert mass-alert--success" role="status">
+              <p class="mass-alert__title">Saved</p>
+              <p>Your hours for Monday are saved.</p>
+            </div>
+            <div class="mass-alert mass-alert--warning" role="status">
+              <p class="mass-alert__title">You are offline</p>
+              <p>
+                Your entry is kept on this phone and sent when you are back
+                online.
+              </p>
+            </div>
+            <div class="mass-alert mass-alert--danger" role="alert">
+              <p class="mass-alert__title">Not sent</p>
+              <p>
+                The request did not go through. Check the email address and try
+                again.
+              </p>
+            </div>
+            <div class="mass-cluster">
+              <span class="mass-badge">Draft</span>
+              <span class="mass-badge mass-badge--info">Sent</span>
+              <span class="mass-badge mass-badge--success">Approved</span>
+              <span class="mass-badge mass-badge--warning">Waiting</span>
+              <span class="mass-badge mass-badge--danger">Rejected</span>
+            </div>
+          </div>
+
+          <div class="mass-stack">
+            <h3>Table</h3>
+            <div
+              class="mass-table-wrap"
+              tabindex="0"
+              role="region"
+              aria-label="Hours this week"
+            >
+              <table class="mass-table">
+                <caption>
+                  Hours this week
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Work</th>
+                    <th scope="col" class="mass-table__num">Hours</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Monday</th>
+                    <td>Excavation and backfill</td>
+                    <td class="mass-table__num">9.5</td>
+                    <td>
+                      <span class="mass-badge mass-badge--success"
+                        >Approved</span
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Tuesday</th>
+                    <td>Demolition</td>
+                    <td class="mass-table__num">10.0</td>
+                    <td>
+                      <span class="mass-badge mass-badge--success"
+                        >Approved</span
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Wednesday</th>
+                    <td>Site services</td>
+                    <td class="mass-table__num">8.0</td>
+                    <td>
+                      <span class="mass-badge mass-badge--warning"
+                        >Waiting</span
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Thursday</th>
+                    <td>Site development</td>
+                    <td class="mass-table__num">9.0</td>
+                    <td><span class="mass-badge">Draft</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band mass-band--surface" id="form">
+        <div class="mass-container mass-container--narrow">
+          <form class="mass-stack mass-stack--loose" action="#form" novalidate>
+            <div class="mass-stack">
+              <h2>Get a quote</h2>
+              <p>
+                Form fields have a visible label. A hint sits under the label.
+                An error says what to do.
+              </p>
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-name">Name</label>
+              <input
+                class="mass-input"
+                id="quote-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+              />
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-email">Email</label>
+              <input
+                class="mass-input"
+                id="quote-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                value="name@example"
+                required
+                aria-invalid="true"
+                aria-describedby="quote-email-error"
+              />
+              <p class="mass-error" id="quote-email-error">
+                Enter an email address, like name@example.com.
+              </p>
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-phone">Phone</label>
+              <p class="mass-hint" id="quote-phone-hint">
+                Optional. We call on weekdays between 7 am and 5 pm.
+              </p>
+              <input
+                class="mass-input"
+                id="quote-phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                aria-describedby="quote-phone-hint"
+              />
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-service">Service</label>
+              <select class="mass-input" id="quote-service" name="service">
+                <option>Excavation and backfill</option>
+                <option>Demolition</option>
+                <option>Site services</option>
+                <option>Site development</option>
+                <option>Heavy equipment and truck rental</option>
+              </select>
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-comments">Comments</label>
+              <textarea
+                class="mass-input"
+                id="quote-comments"
+                name="comments"
+              ></textarea>
+            </div>
+            <label class="mass-check">
+              <input type="checkbox" name="callback" />
+              <span>Call me back instead of sending an email</span>
+            </label>
+            <div class="mass-field">
+              <label class="mass-label" for="quote-ref">Reference</label>
+              <input
+                class="mass-input"
+                id="quote-ref"
+                name="reference"
+                type="text"
+                value="Filled in by the office"
+                disabled
+              />
+            </div>
+            <button
+              class="mass-button mass-button--large mass-button--block"
+              type="submit"
+            >
+              Send request
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="mass-band mass-dark">
+        <div class="mass-container specimen-section">
+          <div class="mass-stack mass-center">
+            <h2>Why choose us</h2>
+            <p class="mass-lead">
+              A charcoal band is the dark theme. Put the class
+              <code>mass-dark</code> on any section and every component inside
+              it follows.
+            </p>
+            <div class="mass-cluster">
+              <a class="mass-button" href="#top">Get a quote</a>
+              <a class="mass-button mass-button--secondary" href="#top"
+                >Learn more</a
+              >
+              <a class="mass-button mass-button--danger" href="#top"
+                >Delete entry</a
+              >
+            </div>
+          </div>
+          <div class="mass-grid">
+            <article class="mass-card">
+              <h3 class="mass-card__title">Safety</h3>
+              <p>Cards, links and text keep their contrast on charcoal.</p>
+              <p class="mass-card__footer">
+                <a class="mass-link" href="#top">Read our values</a>
+              </p>
+            </article>
+            <div class="mass-stack">
+              <div class="mass-alert mass-alert--success" role="status">
+                <p class="mass-alert__title">Saved</p>
+                <p>Your hours for Monday are saved.</p>
+              </div>
+              <div class="mass-alert mass-alert--danger" role="status">
+                <p class="mass-alert__title">Not sent</p>
+                <p>Check the email address and try again.</p>
+              </div>
+              <div class="mass-cluster">
+                <span class="mass-badge">Draft</span>
+                <span class="mass-badge mass-badge--info">Sent</span>
+                <span class="mass-badge mass-badge--success">Approved</span>
+                <span class="mass-badge mass-badge--warning">Waiting</span>
+                <span class="mass-badge mass-badge--danger">Rejected</span>
+              </div>
+            </div>
+            <div class="mass-field">
+              <label class="mass-label" for="dark-site">Site</label>
+              <p class="mass-hint" id="dark-site-hint">
+                Fields work on charcoal too.
+              </p>
+              <input
+                class="mass-input"
+                id="dark-site"
+                type="text"
+                aria-describedby="dark-site-hint"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mass-band" id="logo">
+        <div class="mass-container specimen-section">
+          <div class="mass-stack">
+            <h2>Logo</h2>
+            <p>
+              The logo files are provisional. The mark is redrawn as an SVG from
+              the PNG on the current website. The lockup with the company name
+              exists only as a PNG on a charcoal square. See
+              <code>logos/README.md</code>.
+            </p>
+          </div>
+          <div class="mass-grid">
+            <figure class="mass-stack">
+              <div class="specimen-logo mass-light">
+                <img
+                  src="../logos/mass-mark.svg"
+                  alt="MASS mark on white"
+                  width="700"
+                  height="623"
+                />
+              </div>
+              <figcaption><code>logos/mass-mark.svg</code> on white</figcaption>
+            </figure>
+            <figure class="mass-stack">
+              <div class="specimen-logo mass-dark">
+                <img
+                  src="../logos/mass-mark.svg"
+                  alt="MASS mark on charcoal"
+                  width="700"
+                  height="623"
+                />
+              </div>
+              <figcaption>
+                <code>logos/mass-mark.svg</code> on charcoal
+              </figcaption>
+            </figure>
+            <figure class="mass-stack">
+              <div class="specimen-logo specimen-logo--lockup">
+                <img
+                  src="../logos/mass-lockup-on-charcoal.png"
+                  alt="MASS Excavation &amp; Demolition lockup"
+                  width="1501"
+                  height="1500"
+                />
+              </div>
+              <figcaption>
+                <code>logos/mass-lockup-on-charcoal.png</code>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mass-footer mass-dark">
+      <div class="mass-container">
+        <p class="mass-footer__name">MASS Excavation &amp; Demolition</p>
+        <ul class="mass-footer__list">
+          <li>
+            <a href="mailto:info@massexcavationdemolition.com"
+              >info@massexcavationdemolition.com</a
+            >
+          </li>
+          <li><a href="tel:+16138772052">1 (613) 877-2052</a></li>
+          <li>6571 Bank St, PO Box 52, Greely ON K4P 1N4</li>
+          <li>Monday to Friday, 7 am to 5 pm</li>
+        </ul>
+        <p class="mass-footer__legal">
+          &copy; MASS Excavation &amp; Demolition
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // The design system ships no JavaScript. A page opens and closes its own menu.
+      const toggle = document.querySelector(".mass-nav-toggle");
+      toggle.addEventListener("click", () => {
+        const open = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!open));
+      });
+    </script>
+  </body>
+</html>
