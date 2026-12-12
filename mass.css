@@ -1,0 +1,10 @@
+/*
+ * The plain CSS entry: fonts, tokens, base and components.
+ * For anything that does not use Tailwind. One import is all a page needs:
+ *
+ *   import "@mass-ex/design-system/mass.css";
+ */
+@import "./fonts/poppins.css";
+@import "./tokens/index.css";
+@import "./css/base.css";
+@import "./css/components.css";

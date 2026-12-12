@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 623" role="img" aria-labelledby="mass-mark-title">
+  <title id="mass-mark-title">MASS Excavation &amp; Demolition</title>
+  <defs>
+    <linearGradient id="mass-mark-gradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0">
+      <stop offset="0" stop-color="#AAD4F2" />
+      <stop offset="0.5" stop-color="#79ABDC" />
+      <stop offset="1" stop-color="#488AC9" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#mass-mark-gradient)" d="M0 0h206v623H0zM247 219h206v404H247zM494 0h206v623H494z" />
+</svg>

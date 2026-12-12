@@ -1,0 +1,150 @@
+{
+  "minimums": {
+    "text": 4.5,
+    "ui": 3
+  },
+  "pairs": [
+    { "fg": "--mass-color-text", "bg": "--mass-color-bg", "use": "text" },
+    { "fg": "--mass-color-text", "bg": "--mass-color-surface", "use": "text" },
+    {
+      "fg": "--mass-color-text",
+      "bg": "--mass-color-surface-tint",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-text",
+      "bg": "--mass-color-danger-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-text",
+      "bg": "--mass-color-success-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-text",
+      "bg": "--mass-color-warning-surface",
+      "use": "text"
+    },
+    { "fg": "--mass-color-bg", "bg": "--mass-color-text", "use": "text" },
+
+    { "fg": "--mass-color-text-muted", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-text-muted",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-text-muted",
+      "bg": "--mass-color-surface-tint",
+      "use": "text"
+    },
+
+    { "fg": "--mass-color-heading", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-heading",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-heading",
+      "bg": "--mass-color-surface-tint",
+      "use": "text"
+    },
+
+    { "fg": "--mass-color-action", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-action",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-action",
+      "bg": "--mass-color-surface-tint",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-action-hover",
+      "bg": "--mass-color-bg",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-action-hover",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-action-hover",
+      "bg": "--mass-color-surface-tint",
+      "use": "text"
+    },
+
+    {
+      "fg": "--mass-color-on-action",
+      "bg": "--mass-color-action",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-on-action",
+      "bg": "--mass-color-action-hover",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-on-action",
+      "bg": "--mass-color-danger",
+      "use": "text"
+    },
+
+    { "fg": "--mass-color-danger", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-danger",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-danger",
+      "bg": "--mass-color-danger-surface",
+      "use": "text"
+    },
+    { "fg": "--mass-color-success", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-success",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-success",
+      "bg": "--mass-color-success-surface",
+      "use": "text"
+    },
+    { "fg": "--mass-color-warning", "bg": "--mass-color-bg", "use": "text" },
+    {
+      "fg": "--mass-color-warning",
+      "bg": "--mass-color-surface",
+      "use": "text"
+    },
+    {
+      "fg": "--mass-color-warning",
+      "bg": "--mass-color-warning-surface",
+      "use": "text"
+    },
+
+    {
+      "fg": "--mass-color-border-strong",
+      "bg": "--mass-color-bg",
+      "use": "ui"
+    },
+    {
+      "fg": "--mass-color-border-strong",
+      "bg": "--mass-color-surface",
+      "use": "ui"
+    },
+    { "fg": "--mass-color-focus", "bg": "--mass-color-bg", "use": "ui" },
+    { "fg": "--mass-color-focus", "bg": "--mass-color-surface", "use": "ui" },
+    {
+      "fg": "--mass-color-focus",
+      "bg": "--mass-color-surface-tint",
+      "use": "ui"
+    }
+  ]
+}

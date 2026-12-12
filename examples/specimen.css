@@ -1,0 +1,106 @@
+/*
+ * Layout for the specimen page only. It is not part of the design system and is not shipped.
+ * It uses tokens for every value.
+ */
+.specimen-section > * + * {
+  margin-top: var(--mass-space-8);
+}
+
+.specimen-swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: var(--mass-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.specimen-swatch__chip {
+  display: block;
+  height: var(--mass-space-16);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+.specimen-swatch code,
+.specimen-row code,
+.specimen-token code {
+  display: block;
+  margin-top: var(--mass-space-1);
+  color: var(--mass-color-text-muted);
+  font-size: var(--mass-text-sm);
+  overflow-wrap: anywhere;
+}
+
+.specimen-pair {
+  display: flex;
+  align-items: center;
+  min-height: var(--mass-size-control);
+  padding: var(--mass-space-2) var(--mass-space-3);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+  font-weight: var(--mass-weight-semibold);
+}
+
+.specimen-themes {
+  display: grid;
+  gap: var(--mass-space-6);
+}
+
+.specimen-theme {
+  padding: var(--mass-space-6);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+.specimen-row {
+  padding-block: var(--mass-space-3);
+  border-bottom: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+.specimen-row > * {
+  margin: 0;
+}
+
+.specimen-bar {
+  height: var(--mass-space-4);
+  background-color: var(--mass-color-action);
+}
+
+.specimen-box {
+  width: var(--mass-space-24);
+  height: var(--mass-space-16);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+  background-color: var(--mass-color-bg);
+}
+
+.specimen-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 12rem;
+  padding: var(--mass-space-8);
+  border: var(--mass-border-thin) solid var(--mass-color-border);
+}
+
+.specimen-logo img {
+  height: 6rem;
+  width: auto;
+}
+
+/* The lockup PNG has its own background baked in, which is --mass-grey-800. */
+.specimen-logo--lockup {
+  padding: 0;
+  background-color: var(--mass-grey-800);
+}
+
+.specimen-section .mass-table code {
+  white-space: nowrap;
+}
+
+.specimen-logo--lockup img {
+  height: 12rem;
+}
+
+@media (min-width: 48rem) {
+  .specimen-themes {
+    grid-template-columns: 1fr 1fr;
+  }
+}

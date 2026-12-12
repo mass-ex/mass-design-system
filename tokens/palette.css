@@ -1,0 +1,41 @@
+/*
+ * Raw palette. Every colour the design system allows is defined in this file and nowhere else.
+ * Components and pages use the semantic names in color.css, not these.
+ * Adding or changing a colour here is a decision: record it in docs/decisions/.
+ */
+:root {
+  /* Neutrals */
+  --mass-white: #ffffff;
+  --mass-grey-50: #fafafa;
+  --mass-grey-300: #cacaca;
+  --mass-grey-500: #969696;
+  --mass-grey-700: #5a5b5b;
+  --mass-grey-800: #333434;
+  --mass-charcoal: #2c2c2c;
+
+  /* Blues. 400 is the brand blue. 200 and 500 are the two ends of the logo gradient. */
+  --mass-blue-100: #d4e4f4;
+  --mass-blue-200: #aad4f2;
+  --mass-blue-400: #7dafdd;
+  --mass-blue-500: #488ac9;
+  --mass-blue-700: #28669e;
+  --mass-blue-900: #183b5b;
+
+  /* Status colours. 100 is a background, 300 is for dark backgrounds, 700 is for light ones. */
+  --mass-red-100: #fbe9e7;
+  --mass-red-300: #f4a9a0;
+  --mass-red-700: #a32b1f;
+  --mass-green-100: #e3f3e8;
+  --mass-green-300: #8fd3a8;
+  --mass-green-700: #1d6b3f;
+  --mass-amber-100: #fcefd2;
+  --mass-amber-300: #f2c469;
+  --mass-amber-700: #7a4b00;
+
+  /* The logo gradient, left to right. Decoration only, never behind text. */
+  --mass-gradient-brand: linear-gradient(
+    90deg,
+    var(--mass-blue-200),
+    var(--mass-blue-500)
+  );
+}

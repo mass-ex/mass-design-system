@@ -1,0 +1,38 @@
+# CI for the design system. One job, named ci. The name matters: it is the check a pull
+# request must pass, so do not rename it.
+#
+# It installs Prettier, checks that every file is formatted, and runs the tests.
+# It needs no secrets and can only read the repository.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A new push to a pull request cancels its older run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Every file is formatted with Prettier
+        run: npm run format:check
+      - name: Tests
+        run: npm test

@@ -1,0 +1,29 @@
+/*
+ * Type. One family, four weights, one scale.
+ * Sizes from 2xl up grow with the width of the screen, between a 390px phone and a 1280px desktop.
+ */
+:root {
+  --mass-font-sans:
+    "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mass-font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --mass-weight-regular: 400;
+  --mass-weight-medium: 500;
+  --mass-weight-semibold: 600;
+  --mass-weight-bold: 700;
+
+  --mass-text-sm: 0.875rem; /* 14px. The smallest size allowed. */
+  --mass-text-base: 1rem; /* 16px. Body and controls. */
+  --mass-text-lg: 1.125rem; /* 18px. Lead paragraphs and long reading. */
+  --mass-text-xl: 1.375rem; /* 22px. Small headings. */
+  --mass-text-2xl: clamp(1.5rem, 1.4rem + 0.45vw, 1.75rem); /* 24 to 28px */
+  --mass-text-3xl: clamp(1.75rem, 1.4rem + 1.35vw, 2.5rem); /* 28 to 40px */
+  --mass-text-4xl: clamp(2rem, 1.5rem + 2vw, 3.125rem); /* 32 to 50px */
+  --mass-text-5xl: clamp(2.5rem, 1.2rem + 5.4vw, 5.5rem); /* 40 to 88px */
+
+  --mass-leading-tight: 1.15;
+  --mass-leading-snug: 1.35;
+  --mass-leading-normal: 1.6;
+  --mass-leading-relaxed: 1.75;
+}

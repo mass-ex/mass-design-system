@@ -1,0 +1,129 @@
+/*
+ * The Tailwind v4 theme: fonts, tokens, and a @theme block that maps the tokens to utilities.
+ * Import it after Tailwind:
+ *
+ *   @import "tailwindcss";
+ *   @import "@mass-ex/design-system/tailwind.css";
+ *
+ * Tailwind's own colours, fonts, type sizes, radii and shadows are removed, so a class such as
+ * "bg-red-500" from Tailwind's palette does not exist. Only the names below do.
+ * "inline" makes each utility read the token where it is used, so "mass-dark" regions work.
+ */
+@import "./fonts/poppins.css";
+@import "./tokens/index.css";
+
+@theme inline {
+  /* Colour: semantic names. Use these. */
+  --color-*: initial;
+  --color-bg: var(--mass-color-bg);
+  --color-surface: var(--mass-color-surface);
+  --color-surface-tint: var(--mass-color-surface-tint);
+  --color-text: var(--mass-color-text);
+  --color-text-muted: var(--mass-color-text-muted);
+  --color-heading: var(--mass-color-heading);
+  --color-action: var(--mass-color-action);
+  --color-action-hover: var(--mass-color-action-hover);
+  --color-on-action: var(--mass-color-on-action);
+  --color-focus: var(--mass-color-focus);
+  --color-border: var(--mass-color-border);
+  --color-border-strong: var(--mass-color-border-strong);
+  --color-danger: var(--mass-color-danger);
+  --color-danger-surface: var(--mass-color-danger-surface);
+  --color-success: var(--mass-color-success);
+  --color-success-surface: var(--mass-color-success-surface);
+  --color-warning: var(--mass-color-warning);
+  --color-warning-surface: var(--mass-color-warning-surface);
+
+  /* Colour: raw palette. For decoration only. Text and controls use the names above. */
+  --color-white: var(--mass-white);
+  --color-grey-50: var(--mass-grey-50);
+  --color-grey-300: var(--mass-grey-300);
+  --color-grey-500: var(--mass-grey-500);
+  --color-grey-700: var(--mass-grey-700);
+  --color-grey-800: var(--mass-grey-800);
+  --color-charcoal: var(--mass-charcoal);
+  --color-blue-100: var(--mass-blue-100);
+  --color-blue-200: var(--mass-blue-200);
+  --color-blue-400: var(--mass-blue-400);
+  --color-blue-500: var(--mass-blue-500);
+  --color-blue-700: var(--mass-blue-700);
+  --color-blue-900: var(--mass-blue-900);
+  --color-red-100: var(--mass-red-100);
+  --color-red-300: var(--mass-red-300);
+  --color-red-700: var(--mass-red-700);
+  --color-green-100: var(--mass-green-100);
+  --color-green-300: var(--mass-green-300);
+  --color-green-700: var(--mass-green-700);
+  --color-amber-100: var(--mass-amber-100);
+  --color-amber-300: var(--mass-amber-300);
+  --color-amber-700: var(--mass-amber-700);
+
+  /* Type */
+  --font-*: initial;
+  --font-sans: var(--mass-font-sans);
+  --font-mono: var(--mass-font-mono);
+
+  --font-weight-*: initial;
+  --font-weight-normal: var(--mass-weight-regular);
+  --font-weight-medium: var(--mass-weight-medium);
+  --font-weight-semibold: var(--mass-weight-semibold);
+  --font-weight-bold: var(--mass-weight-bold);
+
+  --text-*: initial;
+  --text-sm: var(--mass-text-sm);
+  --text-sm--line-height: var(--mass-leading-normal);
+  --text-base: var(--mass-text-base);
+  --text-base--line-height: var(--mass-leading-normal);
+  --text-lg: var(--mass-text-lg);
+  --text-lg--line-height: var(--mass-leading-relaxed);
+  --text-xl: var(--mass-text-xl);
+  --text-xl--line-height: var(--mass-leading-snug);
+  --text-2xl: var(--mass-text-2xl);
+  --text-2xl--line-height: var(--mass-leading-snug);
+  --text-3xl: var(--mass-text-3xl);
+  --text-3xl--line-height: var(--mass-leading-tight);
+  --text-4xl: var(--mass-text-4xl);
+  --text-4xl--line-height: var(--mass-leading-tight);
+  --text-5xl: var(--mass-text-5xl);
+  --text-5xl--line-height: var(--mass-leading-tight);
+
+  --leading-*: initial;
+  --leading-tight: var(--mass-leading-tight);
+  --leading-snug: var(--mass-leading-snug);
+  --leading-normal: var(--mass-leading-normal);
+  --leading-relaxed: var(--mass-leading-relaxed);
+
+  /* Spacing: "p-4" is four times --mass-space-1, which is --mass-space-4. */
+  --spacing: var(--mass-space-1);
+  --spacing-gutter: var(--mass-space-gutter);
+  --spacing-section: var(--mass-space-section);
+  --spacing-control: var(--mass-size-control);
+  --spacing-control-lg: var(--mass-size-control-lg);
+
+  /* Widths: "max-w-content". */
+  --container-narrow: var(--mass-width-narrow);
+  --container-text: var(--mass-width-text);
+  --container-content: var(--mass-width-content);
+  --container-wide: var(--mass-width-wide);
+
+  /* Radius: "rounded-none", "rounded-pill", "rounded-full". */
+  --radius-*: initial;
+  --radius-pill: var(--mass-radius-pill);
+
+  /* Shadow: "shadow-none", "shadow-raised", "shadow-overlay". */
+  --shadow-*: initial;
+  --shadow-raised: var(--mass-shadow-raised);
+  --shadow-overlay: var(--mass-shadow-overlay);
+
+  /* Breakpoints. Media queries cannot read a custom property, so the values are repeated
+     from tokens/layout.css. A test checks that they match. */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+
+  /* Motion: "ease-standard". */
+  --ease-*: initial;
+  --ease-standard: var(--mass-ease-standard);
+}

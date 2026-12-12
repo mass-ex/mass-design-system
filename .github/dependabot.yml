@@ -1,0 +1,39 @@
+# Weekly dependency updates: one pull request a week for npm and one for GitHub Actions.
+# CI runs on each one like on any other pull request.
+#
+# cooldown: a release is taken only once it has been out for five days, so one that is
+# withdrawn or found to be compromised in its first days never reaches a pull request here.
+# A security update is not held back by it.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Toronto
+    open-pull-requests-limit: 1
+    cooldown:
+      default-days: 5
+    commit-message:
+      prefix: "deps"
+    groups:
+      npm:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Toronto
+    open-pull-requests-limit: 1
+    cooldown:
+      default-days: 5
+    commit-message:
+      prefix: "deps"
+    groups:
+      actions:
+        patterns: ["*"]
