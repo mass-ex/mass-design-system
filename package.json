@@ -1,0 +1,50 @@
+{
+  "name": "@mass-ex/design-system",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The Mass Excavation & Demolition design system: tokens, fonts, logos, CSS and a lint. Plain files, no build step.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mass-ex/mass-design-system.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./mass.css",
+    "./mass.css": "./mass.css",
+    "./tailwind.css": "./tailwind.css",
+    "./starlight.css": "./starlight.css",
+    "./css/*": "./css/*",
+    "./tokens/*": "./tokens/*",
+    "./fonts/*": "./fonts/*",
+    "./logos/*": "./logos/*",
+    "./lint": "./lint.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "mass.css",
+    "tailwind.css",
+    "starlight.css",
+    "css/",
+    "tokens/",
+    "fonts/",
+    "logos/",
+    "lint.mjs",
+    "design-system.md",
+    "components.md"
+  ],
+  "bin": {
+    "mass-design-lint": "./lint.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}
