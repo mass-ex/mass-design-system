@@ -38,6 +38,7 @@ docs/decisions/      # one file per decision, ADR-nnnn-<slug>.md
 - No build step. The package is used as it sits in git. Do not add a `prepare`, `install` or `build` script, a bundler, a preprocessor or a generated file.
 - No runtime dependencies. Prettier is the only development dependency.
 - Pin every version exactly: no `^` or `~` in `package.json`, and a full commit SHA for every GitHub Action.
+- Dependabot proposes minor and patch updates once a week, in one pull request. It does not propose a new major version of an npm package: take one on purpose, in a pull request of its own. A security fix arrives whatever its size. `.github/dependabot.yml` is the same in every MASS repository.
 - Never add a colour or a font outside the tokens without a decision record. Colour values live only in `tokens/palette.css`. A new colour, font or allowed pair needs an ADR in `docs/decisions/` in the same pull request.
 - Every allowed pair in `tokens/pairs.json` meets WCAG 2.2 AA. If a test says a pair fails, change the colour or remove the pair. Do not lower the minimum.
 - Components use the semantic tokens (`--mass-color-*`), never a palette token or a hex value.
