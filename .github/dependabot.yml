@@ -1,9 +1,25 @@
-# Weekly dependency updates: one pull request a week for npm and one for GitHub Actions.
-# CI runs on each one like on any other pull request.
+# Dependabot proposes updates to the software this repository is built from. The rule for every
+# MASS repository is ADR-0008 in mass-ex/mass-internal (src/content/docs/decisions/). Keep this
+# file the same in all four repositories, apart from the design system line.
+#
+# What arrives:
+# - Once a week, at most one pull request for npm packages, holding every small update
+#   (minor and patch). Packages that must move together arrive together.
+# - Once a week, at most one pull request for small updates to GitHub Actions, and one for
+#   new major versions of them.
+# - A security fix, as soon as GitHub knows of it. See "Security fixes" below.
+#
+# What does not arrive: a new major version of an npm package. A major version is one that may
+# break things. It is taken on purpose, in a pull request made by an agent when the owner asks.
 #
 # cooldown: a release is taken only once it has been out for five days, so one that is
 # withdrawn or found to be compromised in its first days never reaches a pull request here.
-# A security update is not held back by it.
+#
+# Security fixes: the ignore rule for major versions, the cooldown, the weekly schedule and the
+# limit on open pull requests hold back routine updates only. None of them holds back a
+# security fix. A security fix that needs a major version arrives as its own pull request.
+# Security fixes need "Dependabot alerts" and "Dependabot security updates" to be switched on
+# in the repository's settings on GitHub.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -18,9 +34,18 @@ updates:
       default-days: 5
     commit-message:
       prefix: "deps"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       npm:
+        applies-to: version-updates
         patterns: ["*"]
+        update-types: ["minor", "patch"]
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: github-actions
     directory: /
@@ -29,7 +54,7 @@ updates:
       day: monday
       time: "06:00"
       timezone: America/Toronto
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 2
     cooldown:
       default-days: 5
     commit-message:
@@ -37,3 +62,7 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+        update-types: ["minor", "patch"]
+      actions-major:
+        patterns: ["*"]
+        update-types: ["major"]
