@@ -60,3 +60,13 @@ This repository is public. Never commit:
 
 - Poppins only, from the files in `fonts/`. Never link to a font host. Adding a weight means adding its file from the npm package `@fontsource/poppins`, an `@font-face` rule in `fonts/poppins.css`, and a decision record.
 - The logo files are provisional. Do not redraw, recolour or rebuild a logo. When MASS supplies original files, replace the files in `logos/`, update `logos/README.md`, and record it in `docs/decisions/`.
+
+## Keep the internal site current
+
+`mass-ex/mass-internal` describes how everything is set up: the Workers, sign-in, secrets, deploys and who has access. Its pages are under `src/content/docs/`.
+
+- Before you say a task is done, check whether it changed anything those pages describe. A change made in the Cloudflare or GitHub dashboard, or through a connector, counts as much as a change to code.
+- If it did, open a pull request in `mass-internal` that corrects the page, in the same sitting, and name that page in this repository's pull request.
+- Read those pages with `git` or `gh` from the repository. The published site asks for sign-in.
+- If you cannot reach `mass-internal`, tell the owner which page is now wrong. Do not finish without saying so.
+- The pages that change most: `start/what-exists.md`, `start/map.md`, `accounts/secrets.md`, `accounts/arklan-access.md`, `people/sign-in.md`, `reference/open-items.md`.
